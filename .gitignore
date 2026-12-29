@@ -1,0 +1,35 @@
+# === Gradle ===
+.gradle/
+build/
+
+# === Android ===
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+output.json
+
+# === Android Studio / IntelliJ ===
+.idea/
+*.iml
+
+# === Klucze i sekrety ===
+*.jks
+*.keystore
+google-services.json
+
+# === Python (serwer) ===
+.venv/
+__pycache__/
+*.pyc
+
+# === Logi i profilowanie ===
+*.log
+*.hprof
+hs_err_pid*
+
+# === System ===
+.DS_Store
+Thumbs.db
